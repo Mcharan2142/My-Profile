@@ -1,14 +1,14 @@
 # Hi, I'm Charan 👋 
 
-**MSc Plant Biotechnology (University College Dublin) | Bioinformatics | Python & R | GMP-trained**
-📍 Dublin, Ireland
+*MSc Plant Biotechnology (University College Dublin, 2026) | BTech Biotechnology (NIT Warangal)
 
-I'm a biotechnology graduate who combines hands-on wet-lab experience (aseptic plant tissue culture, stress phenotyping, spectrophotometry, microscopy) with reproducible data analysis in Python and R. I'm interested in applying quality-focused, well-documented workflows to biopharmaceutical manufacturing and biologics.
+I analyse sequencing data and build documented, reproducible workflows, from raw reads to interpreted results. I'm looking for bioinformatics and molecular biology roles in India, Ireland and Europe. I'm a biotechnology graduate who combines hands-on wet-lab experience (aseptic plant tissue culture, stress phenotyping, spectrophotometry, microscopy) with reproducible data analysis in Python and R. I'm interested in applying quality-focused, well-documented workflows to biopharmaceutical manufacturing and biologics.
 
 ## 🧬 Featured Projects
 
 | Project | What I did | Tools |
 |---|---|---|
+| [Withania Somnifera_salt_stress_workflow](link) |Differential expression and miRNA-homology screening in a plant stress study with 6 public samples; Galaxy workflow : DESeq2, miRBase/BLAST |
 | [Microbiome Metagenomic Profiling](link) | Built a pipeline from raw reads to taxonomic classification and visualisation across four samples | Fastp, Filtlong, NanoPlot, Kraken2, Krona |
 | [Arabidopsis Spaceflight Meta-transcriptomics](link) | Analysed NASA GeneLab data to test for spaceflight-associated shifts in the Arabidopsis microbiome | Kraken2, DESeq2, PERMANOVA |
 | [Variant Detection & Molecular Evolution](link) | Identified a disease-causing PAH mutation (Phenylketonuria) from raw Illumina reads and detected positive selection in GLYCTK | Variant calling, IQ-TREE, MEME |
@@ -23,14 +23,10 @@ I'm a biotechnology graduate who combines hands-on wet-lab experience (aseptic p
 - **Tools & databases:** Galaxy, FastQC, Clustal Omega, STRING, NCBI, Ensembl, PDB
 - **Quality & manufacturing:** GMP fundamentals (WHO/PIC/S), aseptic technique, data integrity, reproducible documentation
 
-## 📜 Certifications
-
-- Foundations of GMP (USP)
-- Bacterial Bioinformatics (Coursera)
 
 ## 📫 Get in touch
 
-- Email: charanman122000@gmail.com
+- Email: sai.charan.m.work@gmail.com | charanman122000@gmail.com
 - LinkedIn: https://www.linkedin.com/in/sai-sree-charan-manthrirao-86ab44267 
 
-*Currently looking for graduate opportunities in biopharma and bioinformatics.*
+*Currently looking for graduate opportunities in biopharma-labs and bioinformatics.*
